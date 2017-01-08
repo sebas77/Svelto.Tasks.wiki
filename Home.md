@@ -4,7 +4,7 @@ All the main gameobjects are disabled on start, you can enable them separately t
 
 - TestRunner -> C Sharp test Driver
 
-this will run the basic unit tests, the should always succeed.
+this will run the basic unit tests, the should always succeed. Pay attention, the tests can take several seconds to complete.
 
 - TestRunner -> Example Parallel Tasks
 
