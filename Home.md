@@ -33,3 +33,11 @@ this will show how to run parallel tasks on another thread
 - TestRunner -> Example Promises
 
 this will show how to take advantage of the features that can intercept exceptions or tasks stopped on purpose
+
+- UnityVSTaskRunner
+
+if enabled, this will compare the time taken to run 15000 tasks with the standard StartCoroutine and TaskRunner. Press space to switch between methods
+
+- SingleThreadVSMultiThread
+
+show the performance you can gain from using the Multithread feature. Enable one monobehaviour at time to show the SingleThread and the MultiThread difference in performance.
