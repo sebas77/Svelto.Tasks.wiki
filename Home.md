@@ -18,10 +18,6 @@ this will run a combination of Parallel and Serial Tasks using TaskRunner
 
 this will run Serial tasks using the standard StartCoroutine
 
-- TestRunner -> Example Coroutine Ex
-
-this will compare the standard Unity approach with the new TaskRunner approach, which should be always faster
-
 - TestRunner -> Example Task Routine
 
 this will show how to use a ITaskRoutine which can be paused, resumed and restarted
