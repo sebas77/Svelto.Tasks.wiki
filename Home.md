@@ -4,3 +4,4 @@ The first commit toward the 2.0 final version has been done on the 1 dec 2018
 
 ## [[How to Run Svelto.Tasks.Tests]]
 ## [[Tips & Tricks]]
+## [[How to use the TimeSlicedMonoRunner]]
